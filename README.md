@@ -1,6 +1,6 @@
 # Twelfth Night: Dialogue & Character Interaction Analysis
 
-A collaborative computational text analysis project
+Text Analysis
 
 We are studying William Shakespeare's *Twelfth Night* using Python and network graphs to examine character dialogue, relationships, and structural shifts across the play's 5 acts.
 
@@ -17,18 +17,40 @@ The play text is sourced directly from the **Folger Shakespeare Library Digital 
 ### Citation
 > Shakespeare, William. *Twelfth Night*. Edited by Barbara A. Mowat, Paul Werstine, Michael Poston, and Rebecca Niles, Folger Shakespeare Library, 31 July 2015, https://www.folger.edu/explore/shakespeares-works/twelfth-night/.
 
+The network notebooks use the Folger XML version of the play and build on Kim's code:
+> Kim, Heejin (2024). *Shakespearean Character Network*. https://github.com/hkim1596/shakespearean_character_network
+
 ---
 
 ##  Research Questions
 
+How does Viola's disguise connect the divided households of Twelfth Night, and which computational methods capture it most accurately?
 
+We use two versions of the data: Viola and Cesario as one person, and as two people.
 
+---
+
+## Files
+
+| File | What it does |
+|---|---|
+| `data_cleaning.ipynb` | Turns the play into a table, one row per speech (saved in `data/`) |
+| `Character_line_visualization_1.ipynb` | Visualization 1: how many lines each character has |
+| `Visualization_2_networks/` | Visualization 2: character networks (see the README in that folder) |
+| `word_frequency.ipynb` | Visualization 3: word frequency, court vs household (graphs in `figures/`) |
+| `jupyter_notebook_main.ipynb` | Our presentation notebook with all three parts together |
+
+---
+
+## How to Run
 
 Clone the repository
 
 ```bash
 git clone https://github.com/SoumyA4348/twelfth-night-dialogue-analysis.git
 ```
+
+Open a notebook from the folder it is in and run all cells. You need pandas, numpy, matplotlib, nltk, networkx and lxml.
 
 
 
