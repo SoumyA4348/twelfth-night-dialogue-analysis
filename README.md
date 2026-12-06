@@ -55,8 +55,11 @@ Open a notebook from the folder it is in and run all cells. You need pandas, num
 
 
 ## 👥 Group Members
-* Soumya Patel
-* Krish Shah
-* Mason Helman
-* Myra Thomas
-* Abbey Altieri
+
+| Member | What I did |
+|---|---|
+| Soumya Patel 🪷 | Made `data_cleaning.ipynb` and the dataset in `data/`. Made Visualization 3 (`word_frequency.ipynb` and `figures/`). Wrote Section 1 and Section 3 in `jupyter_notebook_main.ipynb`. |
+| Krish Shah | |
+| Mason Helman | |
+| Myra Thomas | |
+| Abbey Altieri | |
