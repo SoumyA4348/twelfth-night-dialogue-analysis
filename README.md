@@ -60,6 +60,6 @@ Open a notebook from the folder it is in and run all cells. You need pandas, num
 |---|---|
 | Soumya Patel 🪷 | Made `data_cleaning.ipynb` and the dataset in `data/`. Made Visualization 3 (`word_frequency.ipynb` and `figures/`). Wrote Section 1 and Section 3 in `jupyter_notebook_main.ipynb`. |
 | Krish Shah | |
-| Mason Helman | |
+| Mason Helman |Made `Character_line_visualization_1.ipynb`. Wrote `Why Visualization 2?` in Jupyter Notebook. Wrote `Methods for Visualization 2` in Group paper. loaded text repository in `Twelfth_night_full_text.txt`. Group organization/role assignment, visible in Slack.|
 | Myra Thomas | |
 | Abbey Altieri | |
